@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0f172a"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Подключение -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔌 Подключение"
+            android:textColor="#38bdf8"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/ipEditText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="IP адрес"
+                android:text="192.168.4.1"
+                android:background="#1e293b"
+                android:padding="12dp"
+                android:textColor="#f8fafc"
+                android:inputType="text"/>
+
+            <Button
+                android:id="@+id/connectButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Подключить"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <!-- Яркость -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡 Яркость DRL"
+            android:textColor="#38bdf8"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/brightnessText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Яркость: 230"
+            android:textColor="#94a3b8"
+            android:layout_marginBottom="8dp"/>
+
+        <SeekBar
+            android:id="@+id/brightnessSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="255"
+            android:progress="230"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Скорость поворотников -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔄 Скорость поворотников"
+            android:textColor="#38bdf8"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/turnSpeedText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Скорость: 350 мс"
+            android:textColor="#94a3b8"
+            android:layout_marginBottom="8dp"/>
+
+        <SeekBar
+            android:id="@+id/turnSpeedSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="500"
+            android:progress="350"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Управление -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎮 Управление"
+            android:textColor="#38bdf8"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <ToggleButton
+            android:id="@+id/drlToggle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textOn="DRL ВКЛ"
+            android:textOff="DRL ВЫКЛ"
+            android:checked="true"
+            android:enabled="false"
+            android:layout_marginBottom="8dp"/>
+
+        <ToggleButton
+            android:id="@+id/leftTurnToggle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textOn="⬅️ Левый поворот"
+            android:textOff="Левый поворот"
+            android:layout_marginBottom="8dp"/>
+
+        <ToggleButton
+            android:id="@+id/rightTurnToggle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textOn="➡️ Правый поворот"
+            android:textOff="Правый поворот"
+            android:layout_marginBottom="8dp"/>
+
+        <ToggleButton
+            android:id="@+id/hazardToggle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textOn="🚨 Аварийка"
+            android:textOff="Аварийка"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Кнопка сохранения -->
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💾 Сохранить настройки"
+            android:backgroundTint="#f59e0b"/>
+
+    </LinearLayout>
+</ScrollView>
